@@ -1,6 +1,9 @@
 // This file will export all the actions/API calls for the application
 // Currently these are placeholder functions that will be implemented when the backend is ready
 
+// Export contract actions
+export * from './contractActions.js';
+
 // Project related actions
 export const fetchProjects = async () => {
   // TODO: Implement API call to fetch projects

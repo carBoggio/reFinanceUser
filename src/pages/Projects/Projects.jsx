@@ -138,46 +138,49 @@ const Projects = () => {
                     onChange={handleInputChange}
                     className="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
                   />
-                  <input
-                    type="text"
-                    name="projectTitle"
-                    placeholder="Título del proyecto"
-                    value={formData.projectTitle}
+                  <select
+                    name="category"
+                    value={formData.category}
                     onChange={handleInputChange}
                     className="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
                     required
-                  />
+                  >
+                    <option value="">Selecciona una categoría</option>
+                    <option value="Educación">Educación</option>
+                    <option value="Salud">Salud</option>
+                    <option value="Infraestructura">Infraestructura</option>
+                    <option value="Medio Ambiente">Medio Ambiente</option>
+                    <option value="Arte y Cultura">Arte y Cultura</option>
+                  </select>
                 </div>
-                <select
-                  name="category"
-                  value={formData.category}
+                
+                <input
+                  type="text"
+                  name="projectTitle"
+                  placeholder="Título del proyecto"
+                  value={formData.projectTitle}
                   onChange={handleInputChange}
-                  className="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
+                  className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
                   required
-                >
-                  <option value="">Selecciona una categoría</option>
-                  <option value="Educación">Educación</option>
-                  <option value="Salud">Salud</option>
-                  <option value="Infraestructura">Infraestructura</option>
-                  <option value="Medio Ambiente">Medio Ambiente</option>
-                  <option value="Arte y Cultura">Arte y Cultura</option>
-                </select>
+                />
+                
                 <textarea
                   name="description"
                   placeholder="Descripción del proyecto"
                   value={formData.description}
                   onChange={handleInputChange}
                   rows="4"
-                  className="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
+                  className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
                   required
                 />
+                
                 <input
                   type="number"
                   name="amount"
                   placeholder="Monto solicitado (ARS)"
                   value={formData.amount}
                   onChange={handleInputChange}
-                  className="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
+                  className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-refinance-blue"
                   required
                 />
                 <div className="flex justify-end gap-4 pt-4">
